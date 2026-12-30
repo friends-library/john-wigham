@@ -8,10 +8,10 @@ in the same township.
 Respecting his grandfather there is a short
 account in the second volume of Piety Promoted,
 by John Field, at page 462,
-from which the following is extracted:--'`He was
+from which the following is extracted:--"`He was
 educated in the way of the Church of England;
 and was in his youth addicted to many youthful follies, and some gross evils.
-But it pleased God, who is rich in mercy toward sinners to call him by His grace,
+But it pleased God, who is rich in mercy toward sinners, to call him by His grace,
 and to reveal His Son in him; whereby about the year 1734,
 he was convinced of the blessed Truth as it is in Jesus, and received it.
 Being thus brought into deep judgment for his transgressions,
@@ -72,7 +72,8 @@ to excuse and pass over the faults and errors that may meet his eye.
 In presenting to the Society of Friends and the public in a printed form,
 what appears to have been written more particularly for private perusal,
 some apology may appear requisite.
-The reasons for adopting this course may be stated very shortly, The Editor,
+The reasons for adopting this course may be stated very shortly.
+The Editor,
 and other relatives and friends of the deceased Author, believing, as they do,
 that there is much valuable instruction contained in what is thus offered,
 think they should have been doing wrong to withhold it; and, moreover,

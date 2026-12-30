@@ -53,8 +53,7 @@ Let your moderation appear unto all men.
 --
 
 [.letter-heading]
-To Elizabeth.
-J+++.+++ Fry.
+To Elizabeth J. Fry.
 
 [.signed-section-context-open]
 Aberdeen, Fifth Month 25th, 1817.
@@ -335,7 +334,7 @@ as thou carefully attendest to it.
 I love thee as a daughter, and shall always be pleased to hear from thee.
 
 First Month 16th, 1821.
-You are a little company in Corwood Meeting, which I frequently think of,
+You are a little company in Cornwood Meeting, which I frequently think of,
 with desires that you may be built up together in the Truth,
 and stand as ensigns to the people about you, that your lights may shine, which,
 if you are circumspect and watchful, will be the case.
@@ -545,8 +544,8 @@ and though day after day passes over in much weariness of the flesh,
 yet by His sustaining love, the bitter is sometimes made sweet,
 and what would otherwise seem hard, is made easy.
 I feel constrained to say, that the Lord is good, inexpressibly good:
-and I have an unshaken (hope,
-which is the precious gift of God,) that when the conflicts of time are over,
+and I have an unshaken hope (which is the precious gift of God),
+that when the conflicts of time are over,
 I shall enter a region of everlasting rest, peace, and joy.
 I leave this as my testimony to the goodness of God,
 (probably the last memorandum I shall make in writing),
@@ -689,7 +688,7 @@ as He is abundantly doing for me.`"
 In the early part of 1837, he took cold, and had a cough that distressed him much,
 especially during the night; at this period, on one of his sons taking leave of him,
 and a daughter-in-law, expressing a hope that he might have a better night, he replied,
-he had no hope of that kind:--'`My hope is in my God,
+he had no hope of that kind:--"`My hope is in my God,
 that he will forgive my sins,--or rather +++[+++my belief is]
 that He has forgiven them; and I feel thankful to Him for that.`"
 
@@ -726,9 +725,9 @@ I esteem it a direct interference of the Lord`'s hand:
 He has seen meet to give me a season of ease from great pain.`"
 
 Seventh day, 30th. On being inquired of how he was, he replied,
-"`I am just about as weak and poorly as I can well be;`' but added,
+"`I am just about as weak and poorly as I can well be;`" but added,
 "`I have a hope--I am favoured with a lively hope, that when I have done with time,
-I shall have peace forever:`' and on its being remarked that
+I shall have peace forever:`" and on its being remarked that
 it was a great mercy to have such a feeling to sustain him,
 he said, "`O yes! and none can tell how precious it is, but those who feel it.`"
 
@@ -743,7 +742,7 @@ In the evening of the same day, he was seized with a fit of severe pain and sick
 and thinking his end near, he sent for some of his family who were not then with him:
 on one of them asking him how he felt, he replied,
 "`I seem to be wading through the Black river, over which Bunyan says there is no bridge,
-and so deep, that poor Christian could scarcely keep his head above water;`' adding,
+and so deep, that poor Christian could scarcely keep his head above water;`" adding,
 "`I have no desire to get better, but just to be wholly resigned to His will.`"
 The agonizing pain he was suffering seemed so to overpower him,
 that he appeared unable to proceed; at length, after a pause,
@@ -774,7 +773,7 @@ In confirmation of this view, allusion was made, in conversation with one of his
 to an expression of Samuel Emlen at a time when
 he was sick in London;--"`Thanks be to the Lord,
 for the hope I have in His mercy;`" on which Joseph Gurney Bevan makes the
-following striking remarks:--'`It then seemed,`" (says he) "`a less strong
+following striking remarks:--"`It then seemed,`" (says he) "`a less strong
 expression,
 than probably through inexperience I then should have expected,
 from a man whose whole life seemed devoted to God.
