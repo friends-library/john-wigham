@@ -7,7 +7,7 @@
 * Remarks on His Trials
 * Religious Exercises and Providential Preservations
 * Observations on the State of Society at Edinburgh, in 1806
-* Visits Parts of Yorkshire, Lincoln`'s Hire, etc. In 1808, Accompanied by George Richardson
+* Visits Parts of Yorkshire, Lincolnshire, etc. In 1808, Accompanied by George Richardson
 * With Same Friend as Companion,
 * Visits the Meetings in and about London, and Some of the Southern and Midland Counties, in 1809
 * Thoughts on the Nature Of Love, 1812
@@ -248,12 +248,12 @@ where I arrived on the 1st of First Month, 1800.
 To His Daughter-in-law, Barbara Wigham.
 
 [.signed-section-context-open]
-Stocknell, First Month 4th, 1800.
+Stockwell, First Month 4th, 1800.
 
 I received yours of Twelfth Month 4th, by which I was refreshed;
 it tended to renew and quicken that love and sympathy,
 by which we have been and are united.
-I am much in my usual way, both in body and mind,have nothing to boast of,
+I am much in my usual way, both in body and mind, have nothing to boast of,
 neither dare I complain; though I have seldom cause of rejoicing,
 yet the Lord has hitherto helped me, with a little help, for which I feel thankful.
 
@@ -312,7 +312,7 @@ has made my feet like hind`'s feet,
 and enabled my poor weak body to undergo almost incredible fatigue.
 He has often enabled me to set up my Ebenezer, and say,
 "`Hitherto has the Lord helped me.`"
-O! what shall I render unto Him for all His benefits I write these memorandums,
+O! what shall I render unto Him for all His benefits! I write these memorandums,
 that when I am gone, my children may be encouraged,
 by seeing and knowing how He has supported me.
 
@@ -384,7 +384,7 @@ A valuable and experienced mind has said,
 that the highest anthem sung in heaven is--"`Your will be done.`"
 No doubt afflicting dispensations cause a struggle in nature; but they are all in love.
 The Lord corrects in mercy, and chastises those He loves; though He is just,
-yet His mercy abounds; prospects in,
+yet His mercy abounds; prospects in
 worldly matters are often disappointed in great mercy.
 I would fondly hope the summer season may restore you to health; but if otherwise,
 the Lord`'s will must be submitted to:--the main thing is peace,
@@ -568,7 +568,7 @@ and my soul was filled with thanksgiving and praise.
 I got to Glasgow on Fourth day, stayed over their Fifth and First day meetings,
 and on Second day set off alone, and reached Aberdeen on Fifth day.
 I found my family well, and did feelingly adopt the language,
-"`What shall I render unto the Lord for all his benefits.`"
+"`What shall I render unto the Lord for all his benefits?`"
 
 [.embedded-content-document.letter]
 --
@@ -776,7 +776,7 @@ I feel, at this time,
 almost faith enough to subscribe myself your brother in
 the tribulations and exercises of the Christian warfare:
 though at times, I scarcely dare think myself one belonging to the family;
-but in this degree of faith, which I now feel, I may venture to say--'`Be, of good cheer,
+but in this degree of faith, which I now feel, I may venture to say--Be of good cheer,
 the Lord will not leave, nor forsake those who put their trust in Him;
 who are willing to be what He would have them to be,
 and to let Him work in them according to his own good pleasure.
@@ -801,7 +801,7 @@ To Elizabeth J. Fry.
 [.signed-section-context-open]
 Aberdeen, Ninth Month 18th, 1810.
 
-I am pleased to hear of your satisfactory visit to+++______+++. I cannot help thinking,
+I am pleased to hear of your satisfactory visit to +++______+++. I cannot help thinking,
 that if those that incline to leave Friends, were, in sincerity,
 to turn their minds to the light of Christ,
 they would soon see beyond the noisy conformity to types and figures,
@@ -854,7 +854,7 @@ and weaken our own souls.
 --
 
 [.letter-heading]
-To Elizabeth J Fry.
+To Elizabeth J. Fry.
 
 [.signed-section-context-open]
 Aberdeen, 6th of Fifth Month, 1811.
@@ -887,7 +887,7 @@ but I have been a poor, frail, imperfect being.
 O! blot out my imperfections, gracious God! for your dear Son`'s sake;
 and enable me henceforth to serve you better.
 Destroy, O! destroy every fibre of selfishness; that what I am, I may be in You alone.
-Amen
+Amen.
 
 Second Month 1st, 1812.
 I have been ruminating upon the excellency of love,
@@ -932,6 +932,11 @@ I feel bodily infirmities increasing, and am content that it should be so.
 It is in the course of nature that this should be the case,
 and the Lord`'s will is incontrovertibly best;
 may nothing in me ever--even as much as wish to oppose it.
+
+--
+
+[.embedded-content-document.letter]
+--
 
 [.letter-heading]
 To His Wife.
@@ -986,7 +991,7 @@ to be formed into such vessels as he sees fit;
 and this unwillingness arises frequently from an
 apprehension of our own unfitness for what He requires.
 But do we not hereby show our distrust of the all-sufficiency
-of His power He requires our passive obedience:
+of His power? He requires our passive obedience:
 the power is His, and the qualification is His gift.
 
 --
